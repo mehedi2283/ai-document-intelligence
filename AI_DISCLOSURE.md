@@ -25,7 +25,6 @@
 - Reviewed the work in the running app and asked for changes, for example the original-document
   pane was hard to read, so I asked for it to be redesigned
 - Ran the system end to end with sample files and supplied the API key
-- [Add anything you changed or decided yourself]
 
 ### How the output was verified
 - 56 automated tests: extraction, OCR, spreadsheets, validation, API endpoints and failure cases
@@ -44,8 +43,58 @@
     the number as "221" from the address. Fixed and covered by a regression test.
 
 ### What I understand and can explain
-[List the parts you can walk through in an interview, e.g. the pipeline steps, why validation
-re-checks the AI's numbers, how semantic search works]
+
+**The pipeline, step by step.** An upload is checked by its first bytes (not its extension), saved
+under a random name, and queued in Redis, so the API answers immediately. A Celery worker then:
+(1) reads the text, directly from digital PDFs with PyMuPDF, with Tesseract OCR for scanned pages
+(after OpenCV clean-up: upscale, denoise, black-and-white), or with pandas for Excel/CSV; (2) splits a
+multi-invoice PDF wherever a new invoice number appears, at most 10 pages per invoice; (3) sends each
+invoice's text to the LLM, which returns JSON in a fixed schema; (4) runs the validation rules;
+(5) creates an embedding for semantic search. Each step's duration is logged, which is where the
+processing history and the timing figures come from.
+
+**Why the AI is never trusted on its own.** LLMs and OCR both make mistakes that look plausible. So
+plain code re-checks every result: subtotal + tax = total, line items add up to the subtotal,
+quantity × price = amount, required fields are present, no duplicate invoice. Anything that fails, or
+that the model marked as uncertain, or that came from a hard-to-read scan, is flagged for a person.
+The evaluation showed why this matters: OCR read "Coffee" as "Cottee", and only the poor-scan rule
+stopped that from being saved silently.
+
+**Why the prompt forbids guessing and calculating.** The brief says no invented values. Every field
+may be null, so the model can say "not found" instead of guessing; an empty field goes to a human,
+while a wrong one silently corrupts the accounts. The model must not calculate totals either: if it
+did, it would quietly "fix" an invoice whose own maths is wrong, and validation could no longer catch it.
+The schema is enforced by the SDK's structured output, so the response is always valid JSON.
+
+**Keyword vs semantic search.** Keyword search uses PostgreSQL full-text search on the invoice
+number, supplier, customer and text: it finds the exact words you type. Semantic search turns the
+query and each invoice into a 384-number vector (embedding) with a small local model, and pgvector
+returns the invoices whose vectors are closest, so "printer supplies" also finds "toner cartridge".
+Both live in the same PostgreSQL database, so no separate vector database is needed.
+
+**Why spreadsheets mostly skip the AI.** When a sheet has recognisable columns such as "Invoice No",
+"Supplier" and "Total", they are mapped directly: exact, instant and free. Only sheets without
+recognisable columns are sent to the LLM.
+
+**Why Python/FastAPI instead of the suggested NestJS.** The OCR, PDF and spreadsheet libraries
+(Tesseract, PyMuPDF, pandas) are Python, so a Python backend keeps everything in one language and one
+codebase. Celery plays the role BullMQ would in Node.js: a Redis-backed job queue with retries.
+
+**How failures are handled.** Unreadable files (corrupted, password-protected, wrong type) fail
+immediately with a readable reason, because retrying won't help. Temporary problems such as an LLM
+outage or rate limit are retried with growing delays. A failed document can be reprocessed from the
+UI. A crashed worker's job goes back on the queue (`acks_late`).
+
+**What the evaluation measured.** 34 labeled invoices in 28 files, with the correct answer for every
+field known in advance, compared field by field: 95.2% of fields correct with OpenAI against 86.4%
+without AI, no invented values, all 6 planted errors caught, and no wrong value saved without a review
+flag. All remaining mistakes are on poor-quality scans. Its limits: the data is synthetic, the sample
+is small, and the scan threshold was set from the same data.
+
+**The bugs found by testing.** (1) Celery worker processes shared one database connection inherited
+from their parent and corrupted it when several files ran at once; each process now opens its own.
+(2) The invoice-number pattern could match across a line break and read "221" from the address. (3)
+OCR misreads on poor scans were saved without a flag. Each fix has a regression test.
 
 ## 2. Prompts used in the product
 
