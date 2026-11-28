@@ -1,0 +1,1070 @@
+{
+  "digital_01.pdf": {
+    "kind": "digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5001",
+        "invoice_date": null,
+        "supplier_name": "Proseware Security Ltd",
+        "customer_name": "Fourth Coffee",
+        "subtotal": 368.0,
+        "tax": 73.6,
+        "total": 441.6,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Lunch buffet (people)",
+            "quantity": 12,
+            "unit_price": 12.0,
+            "amount": 144.0
+          },
+          {
+            "description": "LED panel 60x60",
+            "quantity": 7,
+            "unit_price": 32.0,
+            "amount": 224.0
+          }
+        ],
+        "planted": [
+          "missing_field:invoice_date"
+        ]
+      }
+    ]
+  },
+  "digital_02.pdf": {
+    "kind": "digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5002",
+        "invoice_date": "2024-09-22",
+        "supplier_name": "Woodgrove Facilities Ltd",
+        "customer_name": "Contoso Pvt Ltd",
+        "subtotal": 3468.75,
+        "tax": 693.75,
+        "total": 4162.5,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "CCTV maintenance visit",
+            "quantity": 10,
+            "unit_price": 220.0,
+            "amount": 2200.0
+          },
+          {
+            "description": "Same-day delivery",
+            "quantity": 4,
+            "unit_price": 18.5,
+            "amount": 74.0
+          },
+          {
+            "description": "Docking station",
+            "quantity": 5,
+            "unit_price": 189.0,
+            "amount": 945.0
+          },
+          {
+            "description": "Pallet storage (week)",
+            "quantity": 9,
+            "unit_price": 27.75,
+            "amount": 249.75
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "digital_03.pdf": {
+    "kind": "digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5003",
+        "invoice_date": "2024-03-04",
+        "supplier_name": "Fabrikam Cleaning Services",
+        "customer_name": "Fourth Coffee",
+        "subtotal": 1670.5,
+        "tax": 167.05,
+        "total": 1837.55,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Installation labour (hours)",
+            "quantity": 1,
+            "unit_price": 55.0,
+            "amount": 55.0
+          },
+          {
+            "description": "Docking station",
+            "quantity": 6,
+            "unit_price": 189.0,
+            "amount": 1134.0
+          },
+          {
+            "description": "LED panel 60x60",
+            "quantity": 11,
+            "unit_price": 32.0,
+            "amount": 352.0
+          },
+          {
+            "description": "Same-day delivery",
+            "quantity": 7,
+            "unit_price": 18.5,
+            "amount": 129.5
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "digital_04.pdf": {
+    "kind": "digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5004",
+        "invoice_date": "2024-10-17",
+        "supplier_name": "Adventure Works Catering",
+        "customer_name": "Fourth Coffee",
+        "subtotal": 1567.8,
+        "tax": 125.42,
+        "total": 1693.22,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "CCTV maintenance visit",
+            "quantity": 6,
+            "unit_price": 220.0,
+            "amount": 1320.0
+          },
+          {
+            "description": "Access cards",
+            "quantity": 7,
+            "unit_price": 3.4,
+            "amount": 23.8
+          },
+          {
+            "description": "LED panel 60x60",
+            "quantity": 7,
+            "unit_price": 32.0,
+            "amount": 224.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "digital_05.pdf": {
+    "kind": "digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5005",
+        "invoice_date": "2024-09-15",
+        "supplier_name": "Fabrikam Cleaning Services",
+        "customer_name": "Trey Research",
+        "subtotal": 339.96,
+        "tax": 27.2,
+        "total": 367.16,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "A4 copy paper (box)",
+            "quantity": 4,
+            "unit_price": 24.99,
+            "amount": 99.96
+          },
+          {
+            "description": "CCTV maintenance visit",
+            "quantity": 1,
+            "unit_price": 220.0,
+            "amount": 220.0
+          }
+        ],
+        "planted": [
+          "line_items_mismatch"
+        ]
+      }
+    ]
+  },
+  "digital_06.pdf": {
+    "kind": "digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5006",
+        "invoice_date": "2024-04-30",
+        "supplier_name": "Adventure Works Catering",
+        "customer_name": "Lamna Healthcare",
+        "subtotal": 660.0,
+        "tax": 33.0,
+        "total": 693.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Coffee service",
+            "quantity": 11,
+            "unit_price": 60.0,
+            "amount": 660.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "digital_07.pdf": {
+    "kind": "digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5007",
+        "invoice_date": "2024-05-14",
+        "supplier_name": "Litware Print & Paper",
+        "customer_name": "Lamna Healthcare",
+        "subtotal": 15389.0,
+        "tax": 3077.8,
+        "total": 18466.8,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "CCTV maintenance visit",
+            "quantity": 10,
+            "unit_price": 220.0,
+            "amount": 2200.0
+          },
+          {
+            "description": "Laptop 14in i7",
+            "quantity": 11,
+            "unit_price": 1199.0,
+            "amount": 13189.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "digital_08.pdf": {
+    "kind": "digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5008",
+        "invoice_date": "2024-04-15",
+        "supplier_name": "Wingtip IT Hardware",
+        "customer_name": "Trey Research",
+        "subtotal": 5408.0,
+        "tax": 432.64,
+        "total": 5840.64,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Server rack rental (month)",
+            "quantity": 11,
+            "unit_price": 310.0,
+            "amount": 3410.0
+          },
+          {
+            "description": "Window cleaning",
+            "quantity": 12,
+            "unit_price": 145.0,
+            "amount": 1740.0
+          },
+          {
+            "description": "Toner cartridge black",
+            "quantity": 3,
+            "unit_price": 86.0,
+            "amount": 258.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "digital_09.pdf": {
+    "kind": "digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5009",
+        "invoice_date": "2024-08-12",
+        "supplier_name": "Bright Lights Electrical GmbH",
+        "customer_name": "Relecloud Inc",
+        "subtotal": 500.0,
+        "tax": 95.0,
+        "total": 605.0,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Monthly office cleaning",
+            "quantity": 1,
+            "unit_price": 500.0,
+            "amount": 500.0
+          }
+        ],
+        "planted": [
+          "total_mismatch"
+        ]
+      }
+    ]
+  },
+  "digital_10.pdf": {
+    "kind": "digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5010",
+        "invoice_date": "2024-09-03",
+        "supplier_name": "Bright Lights Electrical GmbH",
+        "customer_name": "Trey Research",
+        "subtotal": 400.0,
+        "tax": 84.0,
+        "total": 484.0,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Lunch buffet (people)",
+            "quantity": 12,
+            "unit_price": 12.0,
+            "amount": 144.0
+          },
+          {
+            "description": "LED panel 60x60",
+            "quantity": 8,
+            "unit_price": 32.0,
+            "amount": 256.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "multi_01.pdf": {
+    "kind": "multi_invoice_pdf",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5011",
+        "invoice_date": null,
+        "supplier_name": "Woodgrove Facilities Ltd",
+        "customer_name": "Contoso Pvt Ltd",
+        "subtotal": 1442.47,
+        "tax": 288.49,
+        "total": 1730.96,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Same-day delivery",
+            "quantity": 5,
+            "unit_price": 18.5,
+            "amount": 92.5
+          },
+          {
+            "description": "Window cleaning",
+            "quantity": 5,
+            "unit_price": 145.0,
+            "amount": 725.0
+          },
+          {
+            "description": "A4 copy paper (box)",
+            "quantity": 3,
+            "unit_price": 24.99,
+            "amount": 74.97
+          },
+          {
+            "description": "Installation labour (hours)",
+            "quantity": 10,
+            "unit_price": 55.0,
+            "amount": 550.0
+          }
+        ],
+        "planted": [
+          "missing_field:invoice_date"
+        ]
+      },
+      {
+        "invoice_number": "INV-2024-5012",
+        "invoice_date": "2024-06-12",
+        "supplier_name": "Proseware Security Ltd",
+        "customer_name": "Relecloud Inc",
+        "subtotal": 139.7,
+        "tax": 27.94,
+        "total": 167.64,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Same-day delivery",
+            "quantity": 7,
+            "unit_price": 18.5,
+            "amount": 129.5
+          },
+          {
+            "description": "Access cards",
+            "quantity": 3,
+            "unit_price": 3.4,
+            "amount": 10.2
+          }
+        ],
+        "planted": []
+      },
+      {
+        "invoice_number": "INV-2024-5013",
+        "invoice_date": "2024-09-15",
+        "supplier_name": "Northwind Office Supplies Ltd",
+        "customer_name": "Fourth Coffee",
+        "subtotal": 2615.97,
+        "tax": 0.0,
+        "total": 2615.97,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Toner cartridge black",
+            "quantity": 9,
+            "unit_price": 86.0,
+            "amount": 774.0
+          },
+          {
+            "description": "A4 copy paper (box)",
+            "quantity": 3,
+            "unit_price": 24.99,
+            "amount": 74.97
+          },
+          {
+            "description": "LED panel 60x60",
+            "quantity": 4,
+            "unit_price": 32.0,
+            "amount": 128.0
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 11,
+            "unit_price": 149.0,
+            "amount": 1639.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "multi_02.pdf": {
+    "kind": "multi_invoice_pdf",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5014",
+        "invoice_date": "2024-10-31",
+        "supplier_name": "Proseware Security Ltd",
+        "customer_name": "Trey Research",
+        "subtotal": 1784.9,
+        "tax": 356.98,
+        "total": 2141.88,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Monthly office cleaning",
+            "quantity": 3,
+            "unit_price": 500.0,
+            "amount": 1500.0
+          },
+          {
+            "description": "A4 copy paper (box)",
+            "quantity": 10,
+            "unit_price": 24.99,
+            "amount": 249.9
+          }
+        ],
+        "planted": [
+          "line_items_mismatch"
+        ]
+      },
+      {
+        "invoice_number": "INV-2024-5015",
+        "invoice_date": "2024-01-01",
+        "supplier_name": "Northwind Office Supplies Ltd",
+        "customer_name": "Contoso Pvt Ltd",
+        "subtotal": 4500.0,
+        "tax": 360.0,
+        "total": 4860.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Monthly office cleaning",
+            "quantity": 9,
+            "unit_price": 500.0,
+            "amount": 4500.0
+          }
+        ],
+        "planted": []
+      },
+      {
+        "invoice_number": "INV-2024-5016",
+        "invoice_date": "2024-10-23",
+        "supplier_name": "Northwind Office Supplies Ltd",
+        "customer_name": "Fourth Coffee",
+        "subtotal": 552.39,
+        "tax": 27.62,
+        "total": 580.01,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "A4 copy paper (box)",
+            "quantity": 11,
+            "unit_price": 24.99,
+            "amount": 274.89
+          },
+          {
+            "description": "Pallet storage (week)",
+            "quantity": 10,
+            "unit_price": 27.75,
+            "amount": 277.5
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "scan_01.pdf": {
+    "kind": "scan",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5017",
+        "invoice_date": "2024-07-23",
+        "supplier_name": "Fabrikam Cleaning Services",
+        "customer_name": "Trey Research",
+        "subtotal": 16337.25,
+        "tax": 816.86,
+        "total": 17154.11,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Monthly office cleaning",
+            "quantity": 12,
+            "unit_price": 500.0,
+            "amount": 6000.0
+          },
+          {
+            "description": "Laptop 14in i7",
+            "quantity": 8,
+            "unit_price": 1199.0,
+            "amount": 9592.0
+          },
+          {
+            "description": "Pallet storage (week)",
+            "quantity": 11,
+            "unit_price": 27.75,
+            "amount": 305.25
+          },
+          {
+            "description": "Installation labour (hours)",
+            "quantity": 8,
+            "unit_price": 55.0,
+            "amount": 440.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "scan_02.pdf": {
+    "kind": "scan",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5018",
+        "invoice_date": "2024-04-01",
+        "supplier_name": "Alpine Ski House AG",
+        "customer_name": "Lamna Healthcare",
+        "subtotal": 694.5,
+        "tax": 56.25,
+        "total": 775.75,
+        "currency": "CHF",
+        "line_items": [
+          {
+            "description": "Same-day delivery",
+            "quantity": 5,
+            "unit_price": 18.5,
+            "amount": 92.5
+          },
+          {
+            "description": "Toner cartridge black",
+            "quantity": 7,
+            "unit_price": 86.0,
+            "amount": 602.0
+          }
+        ],
+        "planted": [
+          "total_mismatch"
+        ]
+      }
+    ]
+  },
+  "scan_03.pdf": {
+    "kind": "scan",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5019",
+        "invoice_date": "2024-01-20",
+        "supplier_name": "Wingtip IT Hardware",
+        "customer_name": "Fourth Coffee",
+        "subtotal": 10791.0,
+        "tax": 1079.1,
+        "total": 11870.1,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Laptop 14in i7",
+            "quantity": 9,
+            "unit_price": 1199.0,
+            "amount": 10791.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "scan_04.pdf": {
+    "kind": "scan",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5020",
+        "invoice_date": "2024-09-18",
+        "supplier_name": "Proseware Security Ltd",
+        "customer_name": "Relecloud Inc",
+        "subtotal": 870.0,
+        "tax": 174.0,
+        "total": 1044.0,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Window cleaning",
+            "quantity": 6,
+            "unit_price": 145.0,
+            "amount": 870.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "scan_05.pdf": {
+    "kind": "scan",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5021",
+        "invoice_date": "2024-03-09",
+        "supplier_name": "Tailspin Courier Co",
+        "customer_name": "Fourth Coffee",
+        "subtotal": 2482.0,
+        "tax": 0.0,
+        "total": 2482.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Laptop 14in i7",
+            "quantity": 2,
+            "unit_price": 1199.0,
+            "amount": 2398.0
+          },
+          {
+            "description": "Lunch buffet (people)",
+            "quantity": 7,
+            "unit_price": 12.0,
+            "amount": 84.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "scan_06.pdf": {
+    "kind": "scan",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5022",
+        "invoice_date": "2024-03-22",
+        "supplier_name": "Tailspin Courier Co",
+        "customer_name": "Contoso Pvt Ltd",
+        "subtotal": 4824.0,
+        "tax": 385.92,
+        "total": 5209.92,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Pallet storage (week)",
+            "quantity": 8,
+            "unit_price": 27.75,
+            "amount": 222.0
+          },
+          {
+            "description": "Toner cartridge black",
+            "quantity": 7,
+            "unit_price": 86.0,
+            "amount": 602.0
+          },
+          {
+            "description": "Monthly office cleaning",
+            "quantity": 8,
+            "unit_price": 500.0,
+            "amount": 4000.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "scan_07.pdf": {
+    "kind": "scan",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5023",
+        "invoice_date": "2024-05-19",
+        "supplier_name": "Adventure Works Catering",
+        "customer_name": "Fourth Coffee",
+        "subtotal": 1395.0,
+        "tax": 0.0,
+        "total": 1395.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "LED panel 60x60",
+            "quantity": 11,
+            "unit_price": 32.0,
+            "amount": 352.0
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 7,
+            "unit_price": 149.0,
+            "amount": 1043.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "scan_08.pdf": {
+    "kind": "scan",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5024",
+        "invoice_date": "2024-02-22",
+        "supplier_name": "Alpine Ski House AG",
+        "customer_name": "Trey Research",
+        "subtotal": 209.0,
+        "tax": 16.93,
+        "total": 225.93,
+        "currency": "CHF",
+        "line_items": [
+          {
+            "description": "Same-day delivery",
+            "quantity": 10,
+            "unit_price": 18.5,
+            "amount": 185.0
+          },
+          {
+            "description": "Lunch buffet (people)",
+            "quantity": 2,
+            "unit_price": 12.0,
+            "amount": 24.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "poor_scan_01.pdf": {
+    "kind": "poor_scan",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5025",
+        "invoice_date": "2024-07-12",
+        "supplier_name": "Adventure Works Catering",
+        "customer_name": "Trey Research",
+        "subtotal": 11089.0,
+        "tax": 554.45,
+        "total": 11643.45,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Laptop 14in i7",
+            "quantity": 9,
+            "unit_price": 1199.0,
+            "amount": 10791.0
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 2,
+            "unit_price": 149.0,
+            "amount": 298.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "poor_scan_02.pdf": {
+    "kind": "poor_scan",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5026",
+        "invoice_date": "2024-08-18",
+        "supplier_name": "Alpine Ski House AG",
+        "customer_name": "Contoso Pvt Ltd",
+        "subtotal": 6940.0,
+        "tax": 562.14,
+        "total": 7502.14,
+        "currency": "CHF",
+        "line_items": [
+          {
+            "description": "Laptop 14in i7",
+            "quantity": 5,
+            "unit_price": 1199.0,
+            "amount": 5995.0
+          },
+          {
+            "description": "Docking station",
+            "quantity": 5,
+            "unit_price": 189.0,
+            "amount": 945.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "poor_scan_03.pdf": {
+    "kind": "poor_scan",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5027",
+        "invoice_date": "2024-10-20",
+        "supplier_name": "Tailspin Courier Co",
+        "customer_name": "Relecloud Inc",
+        "subtotal": 8337.0,
+        "tax": 833.7,
+        "total": 9170.7,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Laptop 14in i7",
+            "quantity": 6,
+            "unit_price": 1199.0,
+            "amount": 7194.0
+          },
+          {
+            "description": "LED panel 60x60",
+            "quantity": 4,
+            "unit_price": 32.0,
+            "amount": 128.0
+          },
+          {
+            "description": "Window cleaning",
+            "quantity": 7,
+            "unit_price": 145.0,
+            "amount": 1015.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "poor_scan_04.pdf": {
+    "kind": "poor_scan",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5028",
+        "invoice_date": "2024-07-13",
+        "supplier_name": "Woodgrove Facilities Ltd",
+        "customer_name": "Fourth Coffee",
+        "subtotal": 2850.0,
+        "tax": 570.0,
+        "total": 3420.0,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Server rack rental (month)",
+            "quantity": 9,
+            "unit_price": 310.0,
+            "amount": 2790.0
+          },
+          {
+            "description": "Coffee service",
+            "quantity": 1,
+            "unit_price": 60.0,
+            "amount": 60.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "poor_scan_05.pdf": {
+    "kind": "poor_scan",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5029",
+        "invoice_date": "2024-08-25",
+        "supplier_name": "Litware Print & Paper",
+        "customer_name": "Trey Research",
+        "subtotal": 2177.0,
+        "tax": 435.4,
+        "total": 2612.4,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Lunch buffet (people)",
+            "quantity": 3,
+            "unit_price": 12.0,
+            "amount": 36.0
+          },
+          {
+            "description": "CCTV maintenance visit",
+            "quantity": 2,
+            "unit_price": 220.0,
+            "amount": 440.0
+          },
+          {
+            "description": "Docking station",
+            "quantity": 9,
+            "unit_price": 189.0,
+            "amount": 1701.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "poor_scan_06.pdf": {
+    "kind": "poor_scan",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5030",
+        "invoice_date": "2024-02-02",
+        "supplier_name": "Woodgrove Facilities Ltd",
+        "customer_name": "Fourth Coffee",
+        "subtotal": 12185.4,
+        "tax": 2437.08,
+        "total": 14622.48,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Lunch buffet (people)",
+            "quantity": 6,
+            "unit_price": 12.0,
+            "amount": 72.0
+          },
+          {
+            "description": "Toner cartridge black",
+            "quantity": 1,
+            "unit_price": 86.0,
+            "amount": 86.0
+          },
+          {
+            "description": "Laptop 14in i7",
+            "quantity": 10,
+            "unit_price": 1199.0,
+            "amount": 11990.0
+          },
+          {
+            "description": "Access cards",
+            "quantity": 11,
+            "unit_price": 3.4,
+            "amount": 37.4
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "ledger.xlsx": {
+    "kind": "spreadsheet",
+    "invoices": [
+      {
+        "invoice_number": "INV-2024-5031",
+        "invoice_date": "2024-11-23",
+        "supplier_name": "Wingtip IT Hardware",
+        "customer_name": "Relecloud Inc",
+        "subtotal": 877.0,
+        "tax": 0.0,
+        "total": 877.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Toner cartridge black",
+            "quantity": 10,
+            "unit_price": 86.0,
+            "amount": 860.0
+          },
+          {
+            "description": "Access cards",
+            "quantity": 5,
+            "unit_price": 3.4,
+            "amount": 17.0
+          }
+        ],
+        "planted": []
+      },
+      {
+        "invoice_number": "INV-2024-5032",
+        "invoice_date": "2024-05-16",
+        "supplier_name": "Coho Vineyard Supplies",
+        "customer_name": "Contoso Pvt Ltd",
+        "subtotal": 1612.0,
+        "tax": 338.52,
+        "total": 1950.52,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Window cleaning",
+            "quantity": 4,
+            "unit_price": 145.0,
+            "amount": 580.0
+          },
+          {
+            "description": "Toner cartridge black",
+            "quantity": 12,
+            "unit_price": 86.0,
+            "amount": 1032.0
+          }
+        ],
+        "planted": []
+      },
+      {
+        "invoice_number": "INV-2024-5033",
+        "invoice_date": "2024-10-28",
+        "supplier_name": "Bright Lights Electrical GmbH",
+        "customer_name": "Contoso Pvt Ltd",
+        "subtotal": 567.0,
+        "tax": 119.07,
+        "total": 686.07,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Docking station",
+            "quantity": 3,
+            "unit_price": 189.0,
+            "amount": 567.0
+          }
+        ],
+        "planted": []
+      },
+      {
+        "invoice_number": "INV-2024-5034",
+        "invoice_date": "2024-02-25",
+        "supplier_name": "Alpine Ski House AG",
+        "customer_name": "Fourth Coffee",
+        "subtotal": 5665.0,
+        "tax": 458.87,
+        "total": 6123.87,
+        "currency": "CHF",
+        "line_items": [
+          {
+            "description": "Monthly office cleaning",
+            "quantity": 11,
+            "unit_price": 500.0,
+            "amount": 5500.0
+          },
+          {
+            "description": "Installation labour (hours)",
+            "quantity": 3,
+            "unit_price": 55.0,
+            "amount": 165.0
+          }
+        ],
+        "planted": []
+      }
+    ]
+  },
+  "corrupted.pdf": {
+    "kind": "corrupted",
+    "invoices": [],
+    "expect_failed": true
+  }
+}

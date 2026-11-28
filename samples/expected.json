@@ -1,0 +1,240 @@
+{
+  "01_clean_invoice.pdf": [
+    {
+      "invoice_number": "INV-2024-1001",
+      "invoice_date": "2024-02-05",
+      "supplier_name": "Northwind Office Supplies Ltd",
+      "customer_name": "Contoso Pvt Ltd",
+      "subtotal": 1556.0,
+      "tax": 155.6,
+      "total": 1711.6,
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Ergonomic office chair",
+          "quantity": 4,
+          "unit_price": 149.0,
+          "amount": 596.0
+        },
+        {
+          "description": "Standing desk 140cm",
+          "quantity": 2,
+          "unit_price": 389.5,
+          "amount": 779.0
+        },
+        {
+          "description": "Monitor arm",
+          "quantity": 4,
+          "unit_price": 45.25,
+          "amount": 181.0
+        }
+      ],
+      "expect_issues": []
+    }
+  ],
+  "02_batch_5_invoices.pdf": [
+    {
+      "invoice_number": "INV-2024-2001",
+      "invoice_date": "2024-03-01",
+      "supplier_name": "Bright Lights Electrical GmbH",
+      "customer_name": "Contoso Pvt Ltd",
+      "subtotal": 650.0,
+      "tax": 123.5,
+      "total": 773.5,
+      "currency": "EUR",
+      "line_items": [
+        {
+          "description": "LED panel 60x60",
+          "quantity": 10,
+          "unit_price": 32.0,
+          "amount": 320.0
+        },
+        {
+          "description": "Installation labour (hours)",
+          "quantity": 6,
+          "unit_price": 55.0,
+          "amount": 330.0
+        }
+      ],
+      "expect_issues": []
+    },
+    {
+      "invoice_number": "INV-2024-2002",
+      "invoice_date": "2024-03-04",
+      "supplier_name": "Fabrikam Cleaning Services",
+      "customer_name": "Contoso Pvt Ltd",
+      "subtotal": 500.0,
+      "tax": 50.0,
+      "total": 560.0,
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Monthly office cleaning",
+          "quantity": 1,
+          "unit_price": 500.0,
+          "amount": 500.0
+        }
+      ],
+      "expect_issues": [
+        "total_mismatch"
+      ]
+    },
+    {
+      "invoice_number": "INV-2024-2003",
+      "invoice_date": null,
+      "supplier_name": "Tailspin Courier Co",
+      "customer_name": "Contoso Pvt Ltd",
+      "subtotal": 222.0,
+      "tax": 11.1,
+      "total": 233.1,
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Same-day delivery",
+          "quantity": 12,
+          "unit_price": 18.5,
+          "amount": 222.0
+        }
+      ],
+      "expect_issues": [
+        "missing_field:invoice_date"
+      ]
+    },
+    {
+      "invoice_number": "INV-2024-2004",
+      "invoice_date": "2024-03-12",
+      "supplier_name": "Wingtip IT Hardware",
+      "customer_name": "Contoso Pvt Ltd",
+      "subtotal": 4955.4,
+      "tax": 495.54,
+      "total": 5450.94,
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Laptop 14in i7",
+          "quantity": 3,
+          "unit_price": 1199.0,
+          "amount": 3597.0
+        },
+        {
+          "description": "Docking station",
+          "quantity": 3,
+          "unit_price": 189.0,
+          "amount": 567.0
+        },
+        {
+          "description": "USB-C cable 2m",
+          "quantity": 6,
+          "unit_price": 12.5,
+          "amount": 75.0
+        },
+        {
+          "description": "Wireless keyboard",
+          "quantity": 3,
+          "unit_price": 59.9,
+          "amount": 179.7
+        },
+        {
+          "description": "Wireless mouse",
+          "quantity": 3,
+          "unit_price": 29.9,
+          "amount": 89.7
+        },
+        {
+          "description": "Extended warranty 3y",
+          "quantity": 3,
+          "unit_price": 149.0,
+          "amount": 447.0
+        }
+      ],
+      "expect_issues": []
+    },
+    {
+      "invoice_number": "INV-2024-2005",
+      "invoice_date": "2024-03-15",
+      "supplier_name": "Adventure Works Catering",
+      "customer_name": "Contoso Pvt Ltd",
+      "subtotal": 320.0,
+      "tax": 32.0,
+      "total": 352.0,
+      "currency": "USD",
+      "line_items": [
+        {
+          "description": "Lunch buffet (people)",
+          "quantity": 20,
+          "unit_price": 12.0,
+          "amount": 240.0
+        },
+        {
+          "description": "Coffee service",
+          "quantity": 1,
+          "unit_price": 60.0,
+          "amount": 60.0
+        }
+      ],
+      "expect_issues": [
+        "line_items_mismatch"
+      ]
+    }
+  ],
+  "03_scanned_invoice.pdf": [
+    {
+      "invoice_number": "INV-2024-3001",
+      "invoice_date": "2024-04-02",
+      "supplier_name": "Litware Print & Paper",
+      "customer_name": "Contoso Pvt Ltd",
+      "subtotal": 718.85,
+      "tax": 143.77,
+      "total": 862.62,
+      "currency": "GBP",
+      "line_items": [
+        {
+          "description": "A4 copy paper (box)",
+          "quantity": 15,
+          "unit_price": 24.99,
+          "amount": 374.85
+        },
+        {
+          "description": "Toner cartridge black",
+          "quantity": 4,
+          "unit_price": 86.0,
+          "amount": 344.0
+        }
+      ],
+      "expect_issues": [],
+      "note": "OCR"
+    }
+  ],
+  "04_poor_quality_scan.pdf": [
+    {
+      "invoice_number": "INV-2024-3002",
+      "invoice_date": "2024-04-09",
+      "supplier_name": "Proseware Security Ltd",
+      "customer_name": "Contoso Pvt Ltd",
+      "subtotal": 390.0,
+      "tax": 78.0,
+      "total": 468.0,
+      "currency": "GBP",
+      "line_items": [
+        {
+          "description": "CCTV maintenance visit",
+          "quantity": 1,
+          "unit_price": 220.0,
+          "amount": 220.0
+        },
+        {
+          "description": "Access cards",
+          "quantity": 50,
+          "unit_price": 3.4,
+          "amount": 170.0
+        }
+      ],
+      "expect_issues": [
+        "maybe low_confidence"
+      ],
+      "note": "OCR, degraded"
+    }
+  ],
+  "05_ledger_for_crossverify.xlsx": "INV-2024-1001 matches 01 (consistent); INV-2024-3001 total 999.99 vs 03 -> mismatch",
+  "06_corrupted.pdf": "status=failed with a readable error"
+}

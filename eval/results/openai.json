@@ -1,0 +1,2186 @@
+{
+  "provider": "openai",
+  "run_at": "2026-11-28T10:22:44+00:00",
+  "wall_seconds": 26.0,
+  "documents": [
+    {
+      "file": "digital_01.pdf",
+      "kind": "digital",
+      "status": "needs_review",
+      "processing_ms": 6754,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 40,
+          "message": null,
+          "created_at": "2026-11-28T10:22:20.278197+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1788,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:20.278197+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 65,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:20.278197+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 4837,
+          "message": null,
+          "created_at": "2026-11-28T10:22:25.200366+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "digital_02.pdf",
+      "kind": "digital",
+      "status": "done",
+      "processing_ms": 6233,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 41,
+          "message": null,
+          "created_at": "2026-11-28T10:22:20.226168+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1737,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:20.226168+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 81,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:20.226168+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 4359,
+          "message": null,
+          "created_at": "2026-11-28T10:22:24.677240+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "digital_03.pdf",
+      "kind": "digital",
+      "status": "done",
+      "processing_ms": 5973,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 42,
+          "message": null,
+          "created_at": "2026-11-28T10:22:20.123492+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1633,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:20.123492+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 47,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:20.123492+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 4239,
+          "message": null,
+          "created_at": "2026-11-28T10:22:24.464162+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "digital_04.pdf",
+      "kind": "digital",
+      "status": "done",
+      "processing_ms": 6199,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 41,
+          "message": null,
+          "created_at": "2026-11-28T10:22:20.045071+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1561,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:20.045071+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 42,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:20.045071+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 4544,
+          "message": null,
+          "created_at": "2026-11-28T10:22:24.644181+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "digital_05.pdf",
+      "kind": "digital",
+      "status": "needs_review",
+      "processing_ms": 1598,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 56,
+          "message": null,
+          "created_at": "2026-11-28T10:22:25.879415+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1143,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:25.879415+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 52,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:25.879415+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 282,
+          "message": null,
+          "created_at": "2026-11-28T10:22:26.277736+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "digital_06.pdf",
+      "kind": "digital",
+      "status": "done",
+      "processing_ms": 1394,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 32,
+          "message": null,
+          "created_at": "2026-11-28T10:22:25.883725+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1138,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:25.883725+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 32,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:25.883725+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 176,
+          "message": null,
+          "created_at": "2026-11-28T10:22:26.110860+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "digital_07.pdf",
+      "kind": "digital",
+      "status": "done",
+      "processing_ms": 1423,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 17,
+          "message": null,
+          "created_at": "2026-11-28T10:22:25.858568+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1076,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:25.858568+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 21,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:25.858568+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 300,
+          "message": null,
+          "created_at": "2026-11-28T10:22:26.190103+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "digital_08.pdf",
+      "kind": "digital",
+      "status": "done",
+      "processing_ms": 1373,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 13,
+          "message": null,
+          "created_at": "2026-11-28T10:22:26.381040+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1139,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:26.381040+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 12,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:26.381040+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 198,
+          "message": null,
+          "created_at": "2026-11-28T10:22:26.600483+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "digital_09.pdf",
+      "kind": "digital",
+      "status": "needs_review",
+      "processing_ms": 1193,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 21,
+          "message": null,
+          "created_at": "2026-11-28T10:22:27.226258+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1037,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:27.226258+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 20,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:27.226258+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 90,
+          "message": null,
+          "created_at": "2026-11-28T10:22:27.359941+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "digital_10.pdf",
+      "kind": "digital",
+      "status": "done",
+      "processing_ms": 1519,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 25,
+          "message": null,
+          "created_at": "2026-11-28T10:22:27.550669+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1280,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:27.550669+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 25,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:27.550669+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 178,
+          "message": null,
+          "created_at": "2026-11-28T10:22:27.758201+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "multi_01.pdf",
+      "kind": "multi_invoice_pdf",
+      "status": "needs_review",
+      "processing_ms": 4197,
+      "pages": 3,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 3,
+      "invoices_found": 3,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 25,
+          "message": null,
+          "created_at": "2026-11-28T10:22:27.464400+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1135,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:27.464400+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 26,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:27.464400+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1081,
+          "message": "page 2",
+          "created_at": "2026-11-28T10:22:28.585083+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 15,
+          "message": "page 2",
+          "created_at": "2026-11-28T10:22:28.585083+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1226,
+          "message": "page 3",
+          "created_at": "2026-11-28T10:22:29.832415+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 10,
+          "message": "page 3",
+          "created_at": "2026-11-28T10:22:29.832415+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 653,
+          "message": null,
+          "created_at": "2026-11-28T10:22:30.517500+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "multi_02.pdf",
+      "kind": "multi_invoice_pdf",
+      "status": "needs_review",
+      "processing_ms": 3664,
+      "pages": 3,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 3,
+      "invoices_found": 3,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 26,
+          "message": null,
+          "created_at": "2026-11-28T10:22:27.672440+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1019,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:27.672440+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 43,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:27.672440+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 968,
+          "message": "page 2",
+          "created_at": "2026-11-28T10:22:28.693890+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 13,
+          "message": "page 2",
+          "created_at": "2026-11-28T10:22:28.693890+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1118,
+          "message": "page 3",
+          "created_at": "2026-11-28T10:22:29.831648+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 9,
+          "message": "page 3",
+          "created_at": "2026-11-28T10:22:29.831648+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 440,
+          "message": null,
+          "created_at": "2026-11-28T10:22:30.288538+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "scan_01.pdf",
+      "kind": "scan",
+      "status": "done",
+      "processing_ms": 3589,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 1604,
+          "message": null,
+          "created_at": "2026-11-28T10:22:30.402603+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1408,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:30.402603+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 52,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:30.402603+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 491,
+          "message": null,
+          "created_at": "2026-11-28T10:22:30.974925+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "scan_02.pdf",
+      "kind": "scan",
+      "status": "needs_review",
+      "processing_ms": 3052,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 1383,
+          "message": null,
+          "created_at": "2026-11-28T10:22:30.359407+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1163,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:30.359407+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 84,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:30.359407+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 385,
+          "message": null,
+          "created_at": "2026-11-28T10:22:30.849806+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "scan_03.pdf",
+      "kind": "scan",
+      "status": "done",
+      "processing_ms": 3385,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 2264,
+          "message": null,
+          "created_at": "2026-11-28T10:22:33.645508+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 979,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:33.645508+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 18,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:33.645508+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 116,
+          "message": null,
+          "created_at": "2026-11-28T10:22:33.785556+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "scan_04.pdf",
+      "kind": "scan",
+      "status": "done",
+      "processing_ms": 3063,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 2033,
+          "message": null,
+          "created_at": "2026-11-28T10:22:33.601470+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 978,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:33.601470+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 12,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:33.601470+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 35,
+          "message": null,
+          "created_at": "2026-11-28T10:22:33.653372+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "scan_05.pdf",
+      "kind": "scan",
+      "status": "done",
+      "processing_ms": 3387,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 1909,
+          "message": null,
+          "created_at": "2026-11-28T10:22:33.855645+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1039,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:33.855645+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 37,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:33.855645+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 388,
+          "message": null,
+          "created_at": "2026-11-28T10:22:34.297437+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "scan_06.pdf",
+      "kind": "scan",
+      "status": "done",
+      "processing_ms": 3567,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 2105,
+          "message": null,
+          "created_at": "2026-11-28T10:22:34.278148+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1134,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:34.278148+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 34,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:34.278148+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 280,
+          "message": null,
+          "created_at": "2026-11-28T10:22:34.598366+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "scan_07.pdf",
+      "kind": "scan",
+      "status": "done",
+      "processing_ms": 3562,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 2292,
+          "message": null,
+          "created_at": "2026-11-28T10:22:37.016631+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1029,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:37.016631+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 30,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:37.016631+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 203,
+          "message": null,
+          "created_at": "2026-11-28T10:22:37.256974+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "scan_08.pdf",
+      "kind": "scan",
+      "status": "done",
+      "processing_ms": 3447,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 2121,
+          "message": null,
+          "created_at": "2026-11-28T10:22:37.036229+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1084,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:37.036229+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 25,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:37.036229+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 204,
+          "message": null,
+          "created_at": "2026-11-28T10:22:37.274769+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "poor_scan_01.pdf",
+      "kind": "poor_scan",
+      "status": "needs_review",
+      "processing_ms": 4037,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 2146,
+          "message": null,
+          "created_at": "2026-11-28T10:22:37.826389+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1301,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:37.826389+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 170,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:37.826389+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 380,
+          "message": null,
+          "created_at": "2026-11-28T10:22:38.402916+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "poor_scan_02.pdf",
+      "kind": "poor_scan",
+      "status": "needs_review",
+      "processing_ms": 3610,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 1915,
+          "message": null,
+          "created_at": "2026-11-28T10:22:37.691713+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1114,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:37.691713+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 80,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:37.691713+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 483,
+          "message": null,
+          "created_at": "2026-11-28T10:22:38.281461+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "poor_scan_03.pdf",
+      "kind": "poor_scan",
+      "status": "needs_review",
+      "processing_ms": 3664,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 2128,
+          "message": null,
+          "created_at": "2026-11-28T10:22:40.707191+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1279,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:40.707191+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 24,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:40.707191+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 215,
+          "message": null,
+          "created_at": "2026-11-28T10:22:40.963692+00:00"
+        }
+      ],
+      "extra_invoices": 1,
+      "extra_numbers": [
+        "v-2024-5027"
+      ]
+    },
+    {
+      "file": "poor_scan_04.pdf",
+      "kind": "poor_scan",
+      "status": "needs_review",
+      "processing_ms": 3311,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 2207,
+          "message": null,
+          "created_at": "2026-11-28T10:22:40.570640+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1054,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:40.570640+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 10,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:40.570640+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 34,
+          "message": null,
+          "created_at": "2026-11-28T10:22:40.620467+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "poor_scan_05.pdf",
+      "kind": "poor_scan",
+      "status": "needs_review",
+      "processing_ms": 2986,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 1578,
+          "message": null,
+          "created_at": "2026-11-28T10:22:41.148175+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1205,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:41.148175+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 29,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:41.148175+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 154,
+          "message": null,
+          "created_at": "2026-11-28T10:22:41.361083+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "poor_scan_06.pdf",
+      "kind": "poor_scan",
+      "status": "needs_review",
+      "processing_ms": 3346,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 1,
+      "invoices_found": 1,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 1695,
+          "message": null,
+          "created_at": "2026-11-28T10:22:41.511113+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 1356,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:41.511113+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 28,
+          "message": "page 1",
+          "created_at": "2026-11-28T10:22:41.511113+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 253,
+          "message": null,
+          "created_at": "2026-11-28T10:22:41.804953+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "ledger.xlsx",
+      "kind": "spreadsheet",
+      "status": "done",
+      "processing_ms": 2318,
+      "pages": 1,
+      "error": null,
+      "expect_failed": false,
+      "invoices_expected": 4,
+      "invoices_found": 4,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "ok",
+          "duration_ms": 531,
+          "message": null,
+          "created_at": "2026-11-28T10:22:41.174054+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 0,
+          "message": "sheet Ledger",
+          "created_at": "2026-11-28T10:22:41.174054+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 32,
+          "message": "sheet Ledger",
+          "created_at": "2026-11-28T10:22:41.174054+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 0,
+          "message": "sheet Ledger",
+          "created_at": "2026-11-28T10:22:41.217440+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 16,
+          "message": "sheet Ledger",
+          "created_at": "2026-11-28T10:22:41.217440+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 0,
+          "message": "sheet Ledger",
+          "created_at": "2026-11-28T10:22:41.241246+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 13,
+          "message": "sheet Ledger",
+          "created_at": "2026-11-28T10:22:41.241246+00:00"
+        },
+        {
+          "stage": "ai_extract",
+          "status": "ok",
+          "duration_ms": 0,
+          "message": "sheet Ledger",
+          "created_at": "2026-11-28T10:22:41.259542+00:00"
+        },
+        {
+          "stage": "validate",
+          "status": "ok",
+          "duration_ms": 26,
+          "message": "sheet Ledger",
+          "created_at": "2026-11-28T10:22:41.259542+00:00"
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "duration_ms": 1665,
+          "message": null,
+          "created_at": "2026-11-28T10:22:42.958761+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    },
+    {
+      "file": "corrupted.pdf",
+      "kind": "corrupted",
+      "status": "failed",
+      "processing_ms": null,
+      "pages": null,
+      "error": "corrupted or unreadable PDF: Failed to open file '/data/uploads/6f4c3ebdf84b4f828a94ae27567d1d6a.pdf' as type pdf.",
+      "expect_failed": true,
+      "invoices_expected": 0,
+      "invoices_found": 0,
+      "events": [
+        {
+          "stage": "extract_text",
+          "status": "failed",
+          "duration_ms": null,
+          "message": "corrupted or unreadable PDF: Failed to open file '/data/uploads/6f4c3ebdf84b4f828a94ae27567d1d6a.pdf' as type pdf.",
+          "created_at": "2026-11-28T10:22:41.004237+00:00"
+        }
+      ],
+      "extra_invoices": 0,
+      "extra_numbers": []
+    }
+  ],
+  "invoices": [
+    {
+      "file": "digital_01.pdf",
+      "kind": "digital",
+      "invoice_number": "INV-2024-5001",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [
+        "missing_field:invoice_date"
+      ],
+      "planted_caught": [
+        "missing_field:invoice_date"
+      ],
+      "needs_review": true,
+      "method": "openai",
+      "issues": [
+        "missing_field"
+      ],
+      "mismatches": {}
+    },
+    {
+      "file": "digital_02.pdf",
+      "kind": "digital",
+      "invoice_number": "INV-2024-5002",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "digital_03.pdf",
+      "kind": "digital",
+      "invoice_number": "INV-2024-5003",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "digital_04.pdf",
+      "kind": "digital",
+      "invoice_number": "INV-2024-5004",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "digital_05.pdf",
+      "kind": "digital",
+      "invoice_number": "INV-2024-5005",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [
+        "line_items_mismatch"
+      ],
+      "planted_caught": [
+        "line_items_mismatch"
+      ],
+      "needs_review": true,
+      "method": "openai",
+      "issues": [
+        "line_items_mismatch"
+      ],
+      "mismatches": {}
+    },
+    {
+      "file": "digital_06.pdf",
+      "kind": "digital",
+      "invoice_number": "INV-2024-5006",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "digital_07.pdf",
+      "kind": "digital",
+      "invoice_number": "INV-2024-5007",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "digital_08.pdf",
+      "kind": "digital",
+      "invoice_number": "INV-2024-5008",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "digital_09.pdf",
+      "kind": "digital",
+      "invoice_number": "INV-2024-5009",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [
+        "total_mismatch"
+      ],
+      "planted_caught": [
+        "total_mismatch"
+      ],
+      "needs_review": true,
+      "method": "openai",
+      "issues": [
+        "total_mismatch"
+      ],
+      "mismatches": {}
+    },
+    {
+      "file": "digital_10.pdf",
+      "kind": "digital",
+      "invoice_number": "INV-2024-5010",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "multi_01.pdf",
+      "kind": "multi_invoice_pdf",
+      "invoice_number": "INV-2024-5011",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [
+        "missing_field:invoice_date"
+      ],
+      "planted_caught": [
+        "missing_field:invoice_date"
+      ],
+      "needs_review": true,
+      "method": "openai",
+      "issues": [
+        "missing_field"
+      ],
+      "mismatches": {}
+    },
+    {
+      "file": "multi_01.pdf",
+      "kind": "multi_invoice_pdf",
+      "invoice_number": "INV-2024-5012",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "multi_01.pdf",
+      "kind": "multi_invoice_pdf",
+      "invoice_number": "INV-2024-5013",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "multi_02.pdf",
+      "kind": "multi_invoice_pdf",
+      "invoice_number": "INV-2024-5014",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [
+        "line_items_mismatch"
+      ],
+      "planted_caught": [
+        "line_items_mismatch"
+      ],
+      "needs_review": true,
+      "method": "openai",
+      "issues": [
+        "line_items_mismatch"
+      ],
+      "mismatches": {}
+    },
+    {
+      "file": "multi_02.pdf",
+      "kind": "multi_invoice_pdf",
+      "invoice_number": "INV-2024-5015",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "multi_02.pdf",
+      "kind": "multi_invoice_pdf",
+      "invoice_number": "INV-2024-5016",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "scan_01.pdf",
+      "kind": "scan",
+      "invoice_number": "INV-2024-5017",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "scan_02.pdf",
+      "kind": "scan",
+      "invoice_number": "INV-2024-5018",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [
+        "total_mismatch"
+      ],
+      "planted_caught": [
+        "total_mismatch"
+      ],
+      "needs_review": true,
+      "method": "openai",
+      "issues": [
+        "total_mismatch"
+      ],
+      "mismatches": {}
+    },
+    {
+      "file": "scan_03.pdf",
+      "kind": "scan",
+      "invoice_number": "INV-2024-5019",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": false,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "scan_04.pdf",
+      "kind": "scan",
+      "invoice_number": "INV-2024-5020",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "scan_05.pdf",
+      "kind": "scan",
+      "invoice_number": "INV-2024-5021",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "scan_06.pdf",
+      "kind": "scan",
+      "invoice_number": "INV-2024-5022",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "scan_07.pdf",
+      "kind": "scan",
+      "invoice_number": "INV-2024-5023",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "scan_08.pdf",
+      "kind": "scan",
+      "invoice_number": "INV-2024-5024",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "openai",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "poor_scan_01.pdf",
+      "kind": "poor_scan",
+      "invoice_number": "INV-2024-5025",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": false,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": false,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": true,
+      "method": "openai",
+      "issues": [
+        "missing_field",
+        "line_item_math",
+        "line_items_mismatch",
+        "low_confidence",
+        "low_confidence",
+        "poor_scan"
+      ],
+      "mismatches": {
+        "invoice_date": {
+          "expected": "2024-07-12",
+          "got": null
+        }
+      }
+    },
+    {
+      "file": "poor_scan_02.pdf",
+      "kind": "poor_scan",
+      "invoice_number": "INV-2024-5026",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": true,
+      "method": "openai",
+      "issues": [
+        "poor_scan"
+      ],
+      "mismatches": {}
+    },
+    {
+      "file": "poor_scan_03.pdf",
+      "kind": "poor_scan",
+      "invoice_number": "INV-2024-5027",
+      "found": false,
+      "fields": {
+        "invoice_number": false,
+        "invoice_date": false,
+        "supplier_name": false,
+        "customer_name": false,
+        "subtotal": false,
+        "tax": false,
+        "total": false,
+        "currency": false
+      },
+      "line_items": false,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": null,
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "poor_scan_04.pdf",
+      "kind": "poor_scan",
+      "invoice_number": "INV-2024-5028",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": false,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": true,
+      "method": "openai",
+      "issues": [
+        "poor_scan"
+      ],
+      "mismatches": {
+        "customer_name": {
+          "expected": "Fourth Coffee",
+          "got": "Fourth Cottee"
+        }
+      }
+    },
+    {
+      "file": "poor_scan_05.pdf",
+      "kind": "poor_scan",
+      "invoice_number": "INV-2024-5029",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": true,
+      "method": "openai",
+      "issues": [
+        "poor_scan"
+      ],
+      "mismatches": {}
+    },
+    {
+      "file": "poor_scan_06.pdf",
+      "kind": "poor_scan",
+      "invoice_number": "INV-2024-5030",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": false,
+        "subtotal": true,
+        "tax": false,
+        "total": false,
+        "currency": true
+      },
+      "line_items": false,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": true,
+      "method": "openai",
+      "issues": [
+        "line_items_mismatch",
+        "total_mismatch",
+        "low_confidence",
+        "low_confidence",
+        "poor_scan"
+      ],
+      "mismatches": {
+        "customer_name": {
+          "expected": "Fourth Coffee",
+          "got": "Fourth Cottee"
+        },
+        "tax": {
+          "expected": 2437.08,
+          "got": 2.44
+        },
+        "total": {
+          "expected": 14622.48,
+          "got": 14.62
+        }
+      }
+    },
+    {
+      "file": "ledger.xlsx",
+      "kind": "spreadsheet",
+      "invoice_number": "INV-2024-5031",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "spreadsheet",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "ledger.xlsx",
+      "kind": "spreadsheet",
+      "invoice_number": "INV-2024-5032",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "spreadsheet",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "ledger.xlsx",
+      "kind": "spreadsheet",
+      "invoice_number": "INV-2024-5033",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "spreadsheet",
+      "issues": [],
+      "mismatches": {}
+    },
+    {
+      "file": "ledger.xlsx",
+      "kind": "spreadsheet",
+      "invoice_number": "INV-2024-5034",
+      "found": true,
+      "fields": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "supplier_name": true,
+        "customer_name": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "line_items": true,
+      "invented": [],
+      "planted": [],
+      "planted_caught": [],
+      "needs_review": false,
+      "method": "spreadsheet",
+      "issues": [],
+      "mismatches": {}
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+# Automated test results
+# Run: 2026-11-28T10:23:39Z inside the api container (docker compose run --rm api pytest -v)
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /usr/local/bin/python3.12
+rootdir: /app
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 56 items
+tests/test_api.py::test_csv_upload_processes_and_validates PASSED        [  1%]
+tests/test_api.py::test_math_error_flags_review_and_correction_clears_it PASSED [  3%]
+tests/test_api.py::test_duplicate_invoice_detected PASSED                [  5%]
+tests/test_api.py::test_rejects_unknown_file_type PASSED                 [  7%]
+tests/test_api.py::test_corrupted_pdf_fails_and_can_be_reprocessed PASSED [  8%]
+tests/test_api.py::test_keyword_search PASSED                            [ 10%]
+tests/test_api.py::test_api_key_required_when_configured PASSED          [ 12%]
+tests/test_api.py::test_delete_document_removes_data_and_file PASSED     [ 14%]
+tests/test_api.py::test_missing_document_404 PASSED                      [ 16%]
+tests/test_extractors.py::test_detect_type_by_magic_bytes PASSED         [ 17%]
+tests/test_extractors.py::test_digital_pdf_multi_page PASSED             [ 19%]
+tests/test_extractors.py::test_corrupted_pdf PASSED                      [ 21%]
+tests/test_extractors.py::test_corrupted_image PASSED                    [ 23%]
+tests/test_extractors.py::test_ocr_image PASSED                          [ 25%]
+tests/test_extractors.py::test_scanned_pdf_uses_ocr PASSED               [ 26%]
+tests/test_extractors.py::test_csv_with_title_rows_and_grouping PASSED   [ 28%]
+tests/test_extractors.py::test_xlsx_multiple_sheets PASSED               [ 30%]
+tests/test_extractors.py::test_corrupted_xlsx PASSED                     [ 32%]
+tests/test_extractors.py::test_split_caps_group_size PASSED              [ 33%]
+tests/test_extractors.py::test_invoice_number_must_be_on_the_same_line PASSED [ 35%]
+tests/test_llm.py::test_regex_baseline PASSED                            [ 37%]
+tests/test_llm.py::test_regex_returns_none_instead_of_guessing PASSED    [ 39%]
+tests/test_llm.py::test_empty_text_skips_llm PASSED                      [ 41%]
+tests/test_llm.py::test_llm_path_uses_schema PASSED                      [ 42%]
+tests/test_llm.py::test_llm_refusal_raises PASSED                        [ 44%]
+tests/test_llm.py::test_openai_path_uses_schema PASSED                   [ 46%]
+tests/test_llm.py::test_openai_refusal_raises PASSED                     [ 48%]
+tests/test_llm.py::test_schema_is_valid_for_openai_strict_mode PASSED    [ 50%]
+tests/test_pipeline.py::test_ocr_confidence_uses_worst_page_of_the_invoice PASSED [ 51%]
+tests/test_pipeline.py::test_poor_scan_flags_review PASSED               [ 53%]
+tests/test_pipeline.py::test_clean_scan_digital_page_and_spreadsheet_are_not_flagged PASSED [ 55%]
+tests/test_pipeline.py::test_flag_cleared_after_human_correction PASSED  [ 57%]
+tests/test_preview.py::test_render_png PASSED                            [ 58%]
+tests/test_preview.py::test_variants_cover_number_formats PASSED         [ 60%]
+tests/test_preview.py::test_find_on_digital_pdf PASSED                   [ 62%]
+tests/test_preview.py::test_find_on_scanned_image PASSED                 [ 64%]
+tests/test_preview.py::test_sheet_table PASSED                           [ 66%]
+tests/test_validation.py::test_to_decimal[1,234.50-1234.50] PASSED       [ 67%]
+tests/test_validation.py::test_to_decimal[$ 99-99] PASSED                [ 69%]
+tests/test_validation.py::test_to_decimal[(12.00)--12.00] PASSED         [ 71%]
+tests/test_validation.py::test_to_decimal[1.234,56-1234.56] PASSED       [ 73%]
+tests/test_validation.py::test_to_decimal[12,50-12.50] PASSED            [ 75%]
+tests/test_validation.py::test_to_decimal[12.5-12.5] PASSED              [ 76%]
+tests/test_validation.py::test_to_decimal[abc-None] PASSED               [ 78%]
+tests/test_validation.py::test_to_decimal[-None] PASSED                  [ 80%]
+tests/test_validation.py::test_to_decimal[None-None] PASSED              [ 82%]
+tests/test_validation.py::test_to_decimal[1.2.3-None] PASSED             [ 83%]
+tests/test_validation.py::test_clean_invoice_passes PASSED               [ 85%]
+tests/test_validation.py::test_missing_fields PASSED                     [ 87%]
+tests/test_validation.py::test_total_mismatch PASSED                     [ 89%]
+tests/test_validation.py::test_line_items_mismatch PASSED                [ 91%]
+tests/test_validation.py::test_line_item_math PASSED                     [ 92%]
+tests/test_validation.py::test_invalid_number_and_date PASSED            [ 94%]
+tests/test_validation.py::test_future_date_is_warning_only PASSED        [ 96%]
+tests/test_validation.py::test_low_confidence_flags_review PASSED        [ 98%]
+tests/test_validation.py::test_rounding_tolerance PASSED                 [100%]
+============================== 56 passed in 7.39s ==============================
+
+# Lint: ruff check app tests
+All checks passed!
