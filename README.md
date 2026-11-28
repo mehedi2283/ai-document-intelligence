@@ -2,26 +2,89 @@
 
 Upload invoices as PDF (digital or scanned), JPG/PNG/TIFF, XLSX/XLS or CSV. The system extracts the text (using OCR where needed), pulls out structured invoice fields with an LLM (Claude or OpenAI), validates them, and makes everything searchable through a REST API and a web UI.
 
-## Run it
+## Reviewer guide: run it in about 10 minutes
+
+Everything runs in Docker, so you don't need to install Python, Node.js, PostgreSQL, Redis or Tesseract yourself.
+
+### 1. Install (once)
+
+| What | Why | Get it |
+|---|---|---|
+| **Docker Desktop** (Windows/macOS) or Docker Engine + Compose (Linux) | Runs all five services | https://docs.docker.com/get-docker/ |
+| **Git** | To download the code | https://git-scm.com/downloads |
+| An **OpenAI or Anthropic API key** (optional) | AI extraction. Without one, the system still runs using a no-AI pattern-matching extractor, which is less accurate. | https://platform.openai.com/api-keys or https://console.anthropic.com |
+| Python 3.10+ (optional) | Only to re-run the evaluation script | https://www.python.org/downloads/ |
+
+Give Docker at least **4 GB of memory** (Docker Desktop → Settings → Resources) and about **6 GB of free disk**. Ports **3000**, **8000** must be free.
+
+### 2. Download and configure
 
 ```bash
-cp .env.example .env        # add ANTHROPIC_API_KEY or OPENAI_API_KEY (optional, see below)
+git clone https://github.com/mehedi2283/ai-document-intelligence.git
+cd ai-document-intelligence
+cp .env.example .env          # Windows PowerShell: Copy-Item .env.example .env
+```
+
+Open `.env` and paste **one** key, for example `OPENAI_API_KEY=sk-...` (or `ANTHROPIC_API_KEY=...`). Leave it empty to run without AI. `.env` is git-ignored, so the key never gets committed.
+
+### 3. Start
+
+```bash
 docker compose up --build
 ```
 
-- Web UI: http://localhost:3000
-- API docs (Swagger): http://localhost:8000/docs
+The **first build takes 5–10 minutes** (it downloads base images, Tesseract and Python/Node packages); later starts take seconds. It's ready when the log shows `Application startup complete` (API) and `celery@... ready` (worker). Then open:
 
-Pick the LLM with `LLM_PROVIDER=anthropic|openai|none` (left empty, the first provider with a key set is used; default models `claude-opus-5-5` and `gpt-4o`, override with `LLM_MODEL`). With no key, extraction falls back to a regex baseline, so the system runs fully offline but less accurately. The embedding model (`BAAI/bge-small-en-v1.5`, ~130 MB) downloads on first use.
+- **Web app:** http://localhost:3000
+- **API documentation** (interactive Swagger): http://localhost:8000/docs
 
-### Tests
+### 4. Try it (5-minute tour)
+
+The `samples/` folder has one file for each scenario in the brief. Drag all six onto the upload tray at http://localhost:3000:
+
+| File | What to look for |
+|---|---|
+| `01_clean_invoice.pdf` | Every field extracted, status **Checked** |
+| `02_batch_5_invoices.pdf` | One PDF split into **5 invoices** (one tab each); invoice 2004 spans two pages; 2002, 2003 and 2005 carry planted errors that are flagged |
+| `03_scanned_invoice.pdf` | Image-only PDF read with **OCR**. Click a field: its value is boxed and magnified on the page image |
+| `04_poor_quality_scan.pdf` | A blurry, tilted scan. OCR mistakes are flagged for review instead of saved silently |
+| `05_ledger_for_crossverify.xlsx` | Excel read without the AI. On invoice INV-2024-3001, click **Compare** to see the PDF-vs-Excel mismatch (total 862.62 vs 999.99) |
+| `06_corrupted.pdf` | Fails cleanly with a readable error |
+
+Then: correct a wrong total on the review page and watch the arithmetic check turn green, and try **Search** with *Similar meaning*, e.g. "printer toner and paper". The first semantic search takes a few seconds while the embedding model loads.
+
+### 5. Run the tests
 
 ```bash
-docker compose up -d db redis
-docker compose run --rm api pytest -v
+docker compose run --rm api pytest -v       # 56 tests; needs the stack from step 3 running
 ```
 
-The unit tests (validation, extractors, LLM wrapper) also run outside Docker. The API tests skip themselves when PostgreSQL is not reachable, and the OCR tests skip when `tesseract` is not installed.
+Saved output from our run: [reports/test-results.txt](reports/test-results.txt).
+
+### 6. Re-run the evaluation (optional)
+
+With the stack running: `python eval/evaluate.py`. It uploads the 28-file labeled dataset, scores every field, deletes its uploads again and rewrites [EVALUATION.md](EVALUATION.md). It uses only Python's standard library. With an API key set it makes about 33 LLM calls (cents).
+
+### 7. Stop and reset
+
+```bash
+docker compose down        # stop; data is kept
+docker compose down -v     # stop and delete all data (database, uploads, downloaded model)
+```
+
+### Troubleshooting
+
+| Problem | Fix |
+|---|---|
+| `Cannot connect to the Docker daemon` / `pipe ... not found` | Start Docker Desktop and wait until it says it's running |
+| `port is already allocated` | Another program uses port 3000 or 8000. Stop it, or change the left-hand port in `docker-compose.yml` (e.g. `"3001:3000"`) |
+| Invoices show "Read by pattern matching (no AI key set)" | No key was found. Put it in `.env` (not `.env.example`), then `docker compose up -d api worker` |
+| Upload works but nothing processes | Check the worker: `docker compose logs worker` |
+| Build fails while downloading packages | Network hiccup; run `docker compose build` again |
+
+### Configuration reference
+
+All settings live in `.env` (see `.env.example`). `LLM_PROVIDER=anthropic|openai|none` picks the LLM; left empty, the first provider with a key set is used. Default models are `claude-opus-5-5` and `gpt-4o`; override with `LLM_MODEL`. `API_KEY` makes the API require an `X-API-Key` header. The embedding model (`BAAI/bge-small-en-v1.5`, ~130 MB) downloads on first use.
 
 ## Results at a glance
 
